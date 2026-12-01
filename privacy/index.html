@@ -66,7 +66,7 @@
         <li>Your library index, watch progress, settings, share credentials, cached artwork, and offline downloads stay on the device (or on your own PC/NAS for the original media files).</li>
         <li>When you connect to a share, the App contacts <strong>your</strong> media servers on your network (or a remote WebDAV endpoint you configure) — not a Meteor content backend.</li>
         <li>The App may fetch remote configuration / policy and open help or information pages from <a href="https://meteor.jlundmark.org/">meteor.jlundmark.org</a> (see below).</li>
-        <li>Movie identification may send filename-derived search terms to a metadata resolver service such as the TMDB or OMDb API (see <a href="/metadata/">Metadata &amp; Attribution</a>).</li>
+        <li>Movie identification may send filename-derived search terms to a metadata resolver service such as the TMDB API (see <a href="/metadata/">Metadata &amp; Attribution</a>).</li>
         <li>Meteor does <strong>not intentionally collect personal data</strong> such as your name, email, postal address, or a Meteor account profile. There is no Meteor login.</li>
         <li>The Android build uses <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> (Google) for limited product metrics and crash diagnostics — not for ads or marketing profiles.</li>
         <li>Those Google SDKs may read a device <strong>advertising ID</strong> where Android makes one available. Meteor does not use it to identify you as a person, show ads, or build a marketing profile.</li>
@@ -138,12 +138,12 @@
         To identify movies and show posters and descriptive information, Meteor may send search
         terms derived from filenames and folder names (for example a title and year), and related
         lookup identifiers when available, from your device to a metadata resolver service such
-        as the TMDB or OMDb API. Artwork and related descriptive data may also be fetched from
+        as the TMDB API. Artwork and related descriptive data may also be fetched from
         Wikidata / Wikimedia-related sources when configured. See
         <a href="/metadata/">Metadata &amp; Attribution</a>.
       </p>
       <p>
-        Meteor uses a metadata resolver service such as the TMDB or OMDb API for accurate titles
+        Meteor uses a metadata resolver service such as the TMDB API for accurate titles
         and metadata. Users are encouraged to support the configured provider — for example by
         contributing to the project or by using their own API key where that option is offered.
       </p>
@@ -200,8 +200,7 @@
       </p>
       <p>
         A free version with core features is planned to remain available. If a paid supporter
-        version is introduced later, the goal is to keep it very affordable — ideally under
-        $1/month. If that happens, this policy will be updated and the applicable app version
+        version is introduced later, this policy will be updated and the applicable app version
         will describe what is billed and by whom. See the <a href="/terms/">Terms of Use</a>.
       </p>
 
@@ -253,7 +252,7 @@
       </p>
       <ul>
         <li>Google (Firebase Analytics, Crashlytics, Google Play distribution), under Google’s terms and privacy documentation. Play Billing is not used for purchases in the current free release.</li>
-        <li>Metadata and artwork providers you trigger through identification (for example TMDB or OMDb), under those providers’ terms.</li>
+        <li>Metadata and artwork providers you trigger through identification (for example TMDB), under those providers’ terms.</li>
         <li>Your own PC, NAS, or remote WebDAV host when you connect the App to it.</li>
         <li>This website (<a href="https://meteor.jlundmark.org/">meteor.jlundmark.org</a>) when the App fetches remote configuration or when you open help / information pages.</li>
       </ul>
