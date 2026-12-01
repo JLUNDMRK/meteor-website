@@ -37,17 +37,6 @@ window.METEOR_SITE = {
       logo: null,
     },
     {
-      id: "omdb",
-      name: "OMDb",
-      enabled: true,
-      homepage: "https://www.omdbapi.com/",
-      attribution:
-        "This product uses the OMDb API (CC BY-NC 4.0; personal / non-commercial). Metadata is cached only on the device.",
-      notice:
-        "Meteor may use OMDb as a metadata resolver service for accurate titles and metadata. Users are encouraged to support OMDb.",
-      logo: null,
-    },
-    {
       id: "wikimedia",
       name: "Wikimedia",
       enabled: true,
