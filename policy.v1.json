@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "issued_at": "2026-12-11T22:44:29Z",
+  "issued_at": "2026-12-11T22:44:59Z",
   "ttl_seconds": 86400,
   "policy": {
     "metadata_enabled": true,
@@ -12,12 +12,10 @@
       },
       "tmdb": {
         "allowed": true,
-        "built_in_key": "enc:SFYp1fZ4BvznyXSYJmojgO7T3Mk7wOQtcuJJ9en03uW07sWSc8BGIiYlStNRDOugynlB4ga2coJCwyxZ",
+        "built_in_key": "enc:iRJiFMg/ztnw23fGC3QAHxZFBGyuBSHgwO9x4jyF6WcKgEYB6OTdYgq/f29p+3WaoCUytfaNv1rDbzSM",
         "byok_allowed": false
       }
     },
-    "min_supported_version_code": 99999,
-    "update_url": "https://play.google.com/store/apps/details?id=com.meteor.mediaplayer",
     "messages": {
       "settings_hint": {
         "sv": "TMDB-metadata är inte tillgänglig just nu. Försök igen senare.",
@@ -39,5 +37,5 @@
       }
     ]
   },
-  "signature": "Rr2jISZoOvC/z1JnBOaHzjmB1uB/yZj7uY9ZscSrpqk="
+  "signature": "Pkj3z9X0e8GZwp9rAKnV9O80IsQb52qZazNCGsDYEVg="
 }
